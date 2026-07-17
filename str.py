@@ -80,7 +80,7 @@ def load_document(file_path):
 @st.cache_resource
 def build_rag():
 
-    folder_path = ""
+    folder_path = " "
 
     all_docs = []
 
